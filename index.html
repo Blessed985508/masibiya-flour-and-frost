@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Masibiya | Flour and Frost</title>
+
+    <!-- Fonts: Playfair Display for headings, DM Sans for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link  href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!---FOR CART ICON-->    
+    <link rel="stylesheet"
+        href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="images/favicon.png?v=2">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <!--nav bar -->
+    <header class="nav" id="nav">
+        <a href="index.html" class="logo" id="brand">
+            <img src="images/logo.png" alt="Masibiya Flour and Frost" width="100" height="100">
+        </a>
+        <nav class="nav__links">
+            <a href="index.html" data-go="cakes">Our cakes</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+            <div class="nav__right">
+                <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+                <button class="cart-btn" id="open-bag" aria-label="Open bag">
+                    <i class="fi fi-rr-shopping-cart"></i>
+                    <span class="bag-count" id="bag-count">0</span>
+                </button>
+            </div>
+    </header>
+
+    <!--SCREEN 1: HOME-->
+    <div class="screen" id="screen-home">
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <!---FIRST COLUMN-->
+            <div class="hero_left">
+                
+                <h1 class="hero_title">Cakes with a little<br><em>extra</em>feeling.</h1>
+                <p class="hero_text">Made-to-order cakes and sweet details for birthdays, big news, quiet wins and
+                    every table worth gathering around.</p>
+                <div class="hero_buttons">
+                    <a href="#cakes" class="btn-dark" data-go="cakes">Find your cake &rarr;</a>
+                    
+                    
+                    <a href="#" class="hero_link" id="hero-whatsapp" target="_blank" rel="noopener">Order via WhatsApp</a>
+                </div> 
+                
+            </div>
+
+            <!--SECOND COLUMN-->
+            <div class="hero_right" id="hero-image"></div>
+        </section>
+
+        
+        <!-- THE CAKES  -->
+        <section class="page" id="cakes">
+
+           
+          
+            <header class="intro">
+                <div>
+                    <p class="eyebrow reveal"><span class="eyebrow__line"></span>The Cake Edit</p>
+                    <h1 class="title reveal delay-1">Start with a feeling.</h1>
+                </div>
+                <p class="intro__text reveal delay-2">
+                    Choose a favourite, then make it yours. Every order can be tailored with
+                    your flavour, size, occasion and finishing words.
+                </p>
+            </header>
+                        
+            <div class="filters" id="filters">
+                <button class="filter is-active" data-filter="all">All</button>
+                <button class="filter" data-filter="celebration">Celebration</button>
+                <button class="filter" data-filter="everyday">Everyday</button>
+                <button class="filter" data-filter="cupcakes">Cupcakes</button>
+            </div>
+                        
+            <p class="filter-status" id="filter-status" aria-live="polite">Showing all 4 cakes</p>
+
+            <!-- 3. PRODUCT GRID -->
+            <section class="grid" id="grid">
+
+                <article class="card reveal" data-category="celebration" data-cake="golden">
+                    <a href="#" class="card__image card__image--golden">
+                        
+                        <!--If the file is missing, the gradient behind it shows instead. -->
+                        <img src="images/goldenHourCake.jpeg" alt="Golden Hour cake" onerror="this.remove()">
+                        <span class="badge">Signature</span>
+                        <span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div class="card__body">
+                        <div class="card__top">
+                            <div>
+                                <p class="category">Celebration</p>
+                                <h3 class="card__title">Golden Hour</h3>
+                            </div>
+                            <p class="price">from R800</p>
+                        </div>
+                        <p class="desc">Vanilla bean sponge · vanilla silk · fresh florals</p>
+                        <a href="#" class="link">Order Now <span>&#8250;</span></a>
+                    </div>
+                </article>
+
+                <article class="card reveal delay-1" data-category="celebration" data-cake="midnight">
+                    <a href="#" class="card__image card__image--midnight">
+                        <img src="images/characterCake.jpeg" alt="Midnight Muse cake" onerror="this.remove()">
+                        <span class="badge">Most loved</span>
+                        <span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div class="card__body">
+                        <div class="card__top">
+                            <div>
+                                <p class="category">Celebration</p>
+                                <h3 class="card__title">Character Cake</h3>
+                            </div>
+                            <p class="price">from R 1100</p>
+                        </div>
+                        <p class="desc">Dark cocoa sponge · chocolate mousse · berry finish</p>
+                        <a href="#" class="link">Order Now <span>&#8250;</span></a>
+                    </div>
+                </article>
+
+                <article class="card reveal delay-2" data-category="everyday" data-cake="velvet">
+                    <a href="#" class="card__image card__image--velvet">
+                        <img src="images/velvetCloud.jpeg" alt="Velvet Cloud cake" onerror="this.remove()">
+                        <span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div class="card__body">
+                        <div class="card__top">
+                            <div>
+                                <p class="category">Everyday</p>
+                                <h3 class="card__title">Velvet Cloud</h3>
+                            </div>
+                            <p class="price">from R 1100</p>
+                        </div>
+                        <p class="desc">Red velvet layers · cream cheese frosting · plush crumb</p>
+                        <a href="#" class="link">Order Now <span>&#8250;</span></a>
+                    </div>
+                </article>
+                
+                <article class="card reveal delay-3" data-category="cupcakes" data-cake="petite">
+                    <a href="#" class="card__image card__image--petite">
+                        <img src="images/cupcakesPetite.jpeg" alt="Petite Poetry cupcakes" onerror="this.remove()">
+                        <span class="badge">12 pieces</span>
+                        <span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div class="card__body">
+                        <div class="card__top">
+                            <div>
+                                <p class="category">Cupcakes</p>
+                                <h3 class="card__title">Petite Poetry</h3>
+                            </div>
+                            <p class="price">from R 460</p>
+                        </div>
+                        <p class="desc">Vanilla cupcakes · hand-piped frosting · gold details</p>
+                        <a href="#" class="link">Order Now <span>&#8250;</span></a>
+                    </div>
+                </article>
+
+            </section>
+
+            <!--  4. CUSTOM-ORDER BANNER  -->
+            <section class="banner">
+                <div class="banner__text">
+                    <p class="eyebrow"><span class="eyebrow__line"></span>Your idea, iced</p>
+                    <h2 class="banner__title">Dreaming of something entirely yours?</h2>
+                    <p class="banner__desc">
+                        Tell us the mood, the moment and the flavours that make it personal.
+                        We will make a considered cake to match.
+                    </p>
+                </div>
+                <a href="#" class="banner__btn">Share your idea <span>&rarr;</span></a>
+            </section>
+
+        </section>
+
+        <section class="combo">
+            <div class="combo__inner">
+                <!-- First column -->
+                <div class="combo__text">
+                    <p class="eyebrow"><span class="eyebrow__line"></span>The Sweet Pair</p>
+                    <h2 class="combo__title">One big cake.<br><em>Twelve</em> little joys.</h2>
+                    <p class="combo__desc">
+                        Why choose between a showstopper and a bite-sized treat? Our cake-and-cupcake
+                        combo gives you both: a beautiful centrepiece for the cutting moment, and
+                        hand-piped cupcakes for everyone to take home.
+                    </p>
+                    <ul class="combo__list">
+                        <li>Perfect for birthdays, showers and office celebrations</li>
+                        <li>Mix and match flavours, from vanilla bean to red velvet</li>
+                        <li>Baked to order with real ingredients</li>
+                    </ul>
+                    <a href="#" class="btn-dark" class="link">Order the combo &rarr;</a>
+                </div>
+        
+                <!-- Second column -->
+                <div class="combo__image">
+                    <img src="images/cakeAndCupcakes.jpeg" alt="Cake and cupcakes combo" width="600" height="600"
+                        loading="lazy">
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+    <section >
+    
+
+
+
+
+        
+    </section>
+
+    
+
+
+
+
+
+
+
+
+
+    
+    <!-- SCREEN 2: PRODUCT PAGE (opens when you click an arrow)-->
+    <main class="page screen" id="screen-product" hidden>
+        <a href="#" class="back" id="back-home">&#8249; Back to the cake edit</a>
+
+        <div class="product">
+            <!-- first Column : picture -->
+            <div class="product__image" id="p-image">
+                <img id="p-img" src="images/goldenHour.jpeg" alt="" onerror="this.remove()">
+            </div>
+
+            <!-- second Column : the order form -->
+            <div class="product__form">
+                <p class="eyebrow"><span class="eyebrow__line"></span><span id="p-category"></span></p>
+                <h1 class="product__title" id="p-name"></h1>
+                <p class="product__desc" id="p-desc"></p>
+                <p class="product__from">from <strong id="p-from"></strong></p>
+                <hr>
+
+                <h4 class="step"><span>01</span> Choose a flavour</h4>
+                <div class="chips" id="p-flavours"></div>
+
+                <h4 class="step"><span>02</span> Choose a size</h4>
+                <div class="sizes" id="p-sizes"></div>
+
+                <div class="two-col">
+                    <div>
+                        <h4 class="step"><span>03</span> The occasion</h4>
+                        <select id="p-occasion">
+                            <option>Birthday</option>
+                            <option>Wedding</option>
+                            <option>Anniversary</option>
+                            <option>Baby shower</option>
+                            <option>Just because</option>
+                        </select>
+                    </div>
+                    <div>
+                        <h4 class="step"><span>04</span> Need it for</h4>
+                        <input type="date" id="p-date">
+                    </div>
+                </div>
+
+                <h4 class="step"><span>05</span> A few words on top <em>(optional)</em></h4>
+                <input type="text" id="p-words" placeholder="e.g. Happy 30th, Thandi">
+
+                <hr>
+                <div class="total-row"><span>Your cake</span><strong id="p-total"></strong></div>
+                <div class="actions">
+                    <button class="btn-dark" id="add-to-bag">Add to bag</button>
+                    <a href="#" class="ask">Ask a question</a>
+                </div>
+                <p class="note">Please allow 72 hours for custom celebration cakes.</p>
+            </div>
+        </div>
+
+        
+    </main>
+
+    <!--3: CHECKOUT -->
+    <main class="page screen" id="screen-checkout" hidden>
+        <p class="eyebrow"><span class="eyebrow__line"></span>Final details</p>
+        <h1 class="title">Let&#8217;s make it official.</h1>
+        <p class="intro__text wide">Share the important bits below. We will confirm availability and payment personally
+            before anything is finalised.</p>
+
+        <div class="checkout">
+            <form id="order-form">
+                <h2 class="section-title"><span class="num">01</span> Your details</h2>
+                <div class="two-col">
+                    <label>Full name <input type="text" id="f-name" placeholder="Your name" required></label>
+                    <label>Phone number <input type="tel" id="f-phone" placeholder="Your best contact number"
+                            required></label>
+                </div>
+                <label>Email <small>(optional)</small>
+                    <input type="email" id="f-email" placeholder="you@example.com">
+                </label>
+
+                <h2 class="section-title"><span class="num">02</span> Collection or delivery</h2>
+                <div class="toggle">
+                    <button type="button" class="toggle__btn is-active" data-mode="Collection">Collection</button>
+                    <button type="button" class="toggle__btn" data-mode="Delivery">Delivery</button>
+                </div>
+                <div class="two-col">
+                    <label>Preferred collection / delivery date
+                        <input type="date" id="f-date" required>
+                    </label>
+                    <label id="address-box" hidden>Delivery address
+                        <input type="text" id="f-address" placeholder="Street, suburb / area">
+                    </label>
+                </div>
+                <label>Anything else we should know? <small>(optional)</small>
+                    <textarea id="f-notes" rows="3"
+                        placeholder="Allergies, colour palette, timing or special notes"></textarea>
+                </label>
+
+                
+            </form>
+
+            <aside class="summary">
+                <p class="eyebrow"><span class="eyebrow__line"></span>Order summary</p>
+                <h3 class="summary__title">Almost there.</h3>
+                <div id="summary-items"></div>
+                <div class="total-row"><span>Estimated subtotal</span><strong id="summary-total"></strong></div>
+                <p class="note">Delivery is quoted separately where applicable. No payment is taken on this page.</p>
+            </aside>
+
+            <button type="submit" form="order-form" class="btn-dark wide-btn">Prepare my order &rarr;</button>
+        </div>
+    </main>
+
+    <!--4: ORDER READY -->
+    <main class="page screen done" id="screen-done" hidden>
+        <div class="done_icon">&#10003;</div>
+        <p class="eyebrow center"><span class="eyebrow__line"></span>One more delicious step</p>
+        <h1 class="title center">Send your order details on Whatsapp<br>to confirm the order</h1>
+        <p class="intro__text center">Send your prepared order to Masibiya Flour and Frost on WhatsApp so we can confirm
+            availability, collection or delivery, and payment details with you personally.</p>
+        <a href="#" class="btn-dark" id="whatsapp" target="_blank" rel="noopener">Send order on WhatsApp</a>
+        <p class="note">Prefer to chat first? You can add any details in the WhatsApp message before sending.</p>
+    </main>
+    
+    <!-- ===== BAG DRAWER (slides in from the right) ===== -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="drawer" id="drawer">
+        <div class="drawer_head">
+            <h3>Your bag</h3><button class="close" id="close-bag">&times;</button>
+        </div>
+        <div class="drawer_items" id="drawer-items"></div>
+        <div class="drawer_foot">
+            <div class="total-row"><span>Estimated subtotal</span><strong id="drawer-total"></strong></div>
+            <p class="note">Final delivery fees, availability and payment are confirmed with you before your order is
+                finalised.</p>
+            <button class="btn-dark wide-btn" id="continue">Continue to order &rarr;</button>
+        </div>
+    </aside>
+
+    <!-- FOOTER  -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+    
+                <img src="images/logo.png" alt="Masibiy FLour and Frost" class="footer-logo">
+    
+                <p>
+                    From our kitchen to your table, we bake with real ingredients, a lot of care and a little extra feeling.
+                    Order early and
+                    let us make your day sweeter.
+                </p>
+    
+                <!-- SOCIAL MEDIA -->
+                <div class="social-links">
+                    <a href="https://wa.me/27768317095" target="_blank" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@masibiya007" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+    
+                </div>
+    
+            </div>
+    
+            <!-- QUICK LINKS -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#cakes">Our Cakes</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+    
+            <!-- CAKES -->
+            <div class="footer-section">
+                <h3>Our Cakes</h3>
+                <ul>
+                    <li><a href="birthdayCakesPictures.html">Birthday Cakes</a></li>
+                    <li><a href="weddingCakesPictures.html">Wedding Cakes</a></li>
+                    <li><a href="anniversaryCakePictures.html">Anniversary Cakes</a></li>
+                    <li><a href="graduationDayPictures.html">Graduation Cakes</a></li>
+                </ul>
+            </div>
+    
+            <!-- CONTACT -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:0620142447">
+                        062 014 2447
+                    </a>
+                </p>
+    
+                <p>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/27768317095" target="_blank">
+                        WhatsApp Us
+                    </a>
+                </p>
+    
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Witbank, Mpumalanga
+                </p>
+    
+                <p>
+                    <i class="fa-solid fa-clock"></i>
+                    Mon - Sat: 08:00 - 17:00
+                </p>
+    
+            </div>
+    
+        </div>
+    
+    
+        <!-- FOOTER BOTTOM -->
+    
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Masibiya | Frost and Flour.
+                All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    </body>
+
+</html>
+
