@@ -2356,24 +2356,3 @@ textarea {
     font-weight: 600;
 }
 
-.combo__list {
-    list-style: none;
-    margin-bottom: 32px;
-}
-
-.combo__list li {
-    position: relative;
-    padding-left: 22px;
-    margin-bottom: 10px;
-    font-size: 14px;
-    color: #2a1d17;
-}
-
-.combo__list li::before {
-    content: "\2726";
-    position: absolute;
-    left: 0;
-    color: #c06564;
-    font-size: 12px;
-    top: 2px;
-}
