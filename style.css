@@ -2377,10 +2377,3 @@ textarea {
     font-size: 12px;
     top: 2px;
 }
-
-.arrow i {
-    transform: rotate(45deg);
-}
-.arrow {
-    color: #fff;
-}
